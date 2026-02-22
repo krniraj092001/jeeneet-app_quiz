@@ -59,6 +59,7 @@ import {
 import Markdown from 'react-markdown';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Question, Language, ExamType } from './types';
 import { generateQuestions } from './services/geminiService';
 import { cn } from './utils';
@@ -1442,6 +1443,7 @@ export default function App() {
           )}
         </AnimatePresence>
       </main>
+      <SpeedInsights />
     </div>
   );
 }
